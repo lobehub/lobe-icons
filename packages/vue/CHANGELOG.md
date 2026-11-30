@@ -2,6 +2,31 @@
 
 # Changelog
 
+## [Version&nbsp;1.3.0](https://github.com/lobehub/lobe-icons/compare/@lobehub/icons-vue@1.2.0...@lobehub/icons-vue@1.3.0)
+
+<sup>Released on **2026-11-30**</sup>
+
+#### ✨ Features
+
+- **lobebase**: Add LobeBase brand icons.
+
+<br/>
+
+<details>
+<summary><kbd>Improvements and Fixes</kbd></summary>
+
+#### What's improved
+
+- **lobebase**: Add LobeBase brand icons, closes [#485](https://github.com/lobehub/lobe-icons/issues/485) ([f1df9a2](https://github.com/lobehub/lobe-icons/commit/f1df9a2))
+
+</details>
+
+<div align="right">
+
+[![](https://img.shields.io/badge/-BACK_TO_TOP-151515?style=flat-square)](#readme-top)
+
+</div>
+
 ## [Version&nbsp;1.2.0](https://github.com/lobehub/lobe-icons/compare/@lobehub/icons-vue@1.1.0...@lobehub/icons-vue@1.2.0)
 
 <sup>Released on **2026-11-23**</sup>
