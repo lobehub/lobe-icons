@@ -2,6 +2,33 @@
 
 # Changelog
 
+## [Version&nbsp;6.21.0](https://github.com/lobehub/lobe-icons/compare/v6.20.0...v6.21.0)
+
+<sup>Released on **2026-11-30**</sup>
+
+#### ✨ Features
+
+- **auto**: Auto build static icons.
+- **lobebase**: Add LobeBase brand icons.
+
+<br/>
+
+<details>
+<summary><kbd>Improvements and Fixes</kbd></summary>
+
+#### What's improved
+
+- **auto**: Auto build static icons ([f90c9fe](https://github.com/lobehub/lobe-icons/commit/f90c9fe))
+- **lobebase**: Add LobeBase brand icons, closes [#485](https://github.com/lobehub/lobe-icons/issues/485) ([f1df9a2](https://github.com/lobehub/lobe-icons/commit/f1df9a2))
+
+</details>
+
+<div align="right">
+
+[![](https://img.shields.io/badge/-BACK_TO_TOP-151515?style=flat-square)](#readme-top)
+
+</div>
+
 ## [Version&nbsp;6.20.0](https://github.com/lobehub/lobe-icons/compare/v6.19.0...v6.20.0)
 
 <sup>Released on **2026-11-23**</sup>
