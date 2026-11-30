@@ -206,6 +206,7 @@ export { default as LLaVA, type CompoundedIcon as LLaVAProps } from './LLaVA';
 export { default as LlmApi, type CompoundedIcon as LlmApiProps } from './LlmApi';
 export { default as LlmGateway, type CompoundedIcon as LlmGatewayProps } from './LlmGateway';
 export { default as LmStudio, type CompoundedIcon as LmStudioProps } from './LmStudio';
+export { default as LobeBase, type CompoundedIcon as LobeBaseProps } from './LobeBase';
 export { default as LobeHub, type CompoundedIcon as LobeHubProps } from './LobeHub';
 export { default as Lobot, type CompoundedIcon as LobotProps } from './Lobot';
 export { default as LongCat, type CompoundedIcon as LongCatProps } from './LongCat';

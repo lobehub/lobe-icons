@@ -3743,6 +3743,25 @@
     "title": "LM Studio"
   },
   {
+    "color": "#8b4dce",
+    "desc": "https://lobebase.com",
+    "docsUrl": "lobe-base",
+    "fullTitle": "LobeBase",
+    "group": "provider",
+    "id": "LobeBase",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": true,
+      "hasText": true,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "LobeBase"
+  },
+  {
     "color": "#fff",
     "desc": "https://lobehub.com",
     "docsUrl": "lobe-hub",
