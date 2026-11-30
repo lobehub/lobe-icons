@@ -1,0 +1,98 @@
+---
+title: Morse
+description: https://trymorse.ai
+category: Provider
+---
+
+import { Morse } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+import ColorPreview from '../components/ColorPreview';
+import DocsPreview from '../components/DocsPreview';
+
+## Icons
+
+<DocsPreview>
+  <Flexbox gap={16} horizontal>
+    <Morse size={64} />
+    <Morse.Color size={64} />
+  </Flexbox>
+</DocsPreview>
+
+```tsx
+import { Morse } from '@lobehub/icons';
+
+export default () => (
+  <>
+    <Morse size={64} />
+    <Morse.Color size={64} />
+  </>
+);
+```
+
+## Text
+
+<DocsPreview>{<Morse.Text size={48} />}</DocsPreview>
+
+```tsx
+import { Morse } from '@lobehub/icons';
+
+export default () => <Morse.Text size={48} />;
+```
+
+## Combine
+
+<DocsPreview>
+  {
+    <Flexbox gap={16} align={'flex-start'}>
+      <Morse.Combine size={64} />
+      <Morse.Combine size={64} type={'color'} />
+    </Flexbox>
+  }
+</DocsPreview>
+
+```tsx
+import { Morse } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+export default () => (
+  <Flexbox gap={16} align={'flex-start'}>
+    <Morse.Combine size={64} />
+    <Morse.Combine size={64} type={'color'} />
+  </Flexbox>
+);
+```
+
+## Avatars
+
+<DocsPreview>
+  <Flexbox gap={16} horizontal>
+    <Morse.Avatar size={64} />
+    <Morse.Avatar size={64} shape={'square'} />
+  </Flexbox>
+</DocsPreview>
+
+```tsx
+import { Morse } from '@lobehub/icons';
+
+export default () => (
+  <>
+    <Morse.Avatar size={64} />
+    <Morse.Avatar size={64} shape={'square'} />
+  </>
+);
+```
+
+## Colors
+
+<DocsPreview>
+  <ColorPreview color={Morse.colorPrimary} />
+</DocsPreview>
+
+```tsx
+import { Morse } from '@lobehub/icons';
+
+import ColorPreview from '../components/ColorPreview';
+
+export default () => <ColorPreview color={Morse.colorPrimary} />;
+```
