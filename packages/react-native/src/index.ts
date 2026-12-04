@@ -210,6 +210,7 @@ export {
   type CompoundedIcon as HermesAgentProps,
 } from './icons/HermesAgent';
 export { default as Higress, type CompoundedIcon as HigressProps } from './icons/Higress';
+export { default as HopBase, type CompoundedIcon as HopBaseProps } from './icons/HopBase';
 export { default as Huawei, type CompoundedIcon as HuaweiProps } from './icons/Huawei';
 export {
   default as HuaweiCloud,

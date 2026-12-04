@@ -29,4 +29,14 @@ describe('ProviderIcon brand resolution', () => {
 
     expect(markup).toContain(`<title>${title}</title>`);
   });
+
+  it('resolves HopBase in ProviderIcon and ProviderCombine', () => {
+    const iconMarkup = renderToStaticMarkup(<ProviderIcon provider={'hopbase'} type={'color'} />);
+    const combineMarkup = renderToStaticMarkup(
+      <ProviderCombine provider={'hopbase'} type={'color'} />,
+    );
+
+    expect(iconMarkup).toContain('<title>HopBase</title>');
+    expect(combineMarkup).toContain('HopBase');
+  });
 });
