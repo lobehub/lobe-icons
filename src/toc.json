@@ -420,6 +420,25 @@
     "title": "Amp"
   },
   {
+    "color": "#000",
+    "desc": "https://amux.ai",
+    "docsUrl": "amux-ai",
+    "fullTitle": "Amux AI",
+    "group": "provider",
+    "id": "AmuxAI",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": false,
+      "hasCombine": true,
+      "hasText": true,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Amux AI"
+  },
+  {
     "color": "#514BFD",
     "desc": "https://anspire.ai",
     "docsUrl": "anspire",

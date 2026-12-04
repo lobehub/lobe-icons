@@ -1,0 +1,98 @@
+---
+title: Amux AI
+description: https://amux.ai
+category: Provider
+---
+
+import { AmuxAI } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+import ColorPreview from '../components/ColorPreview';
+import DocsPreview from '../components/DocsPreview';
+
+## Icons
+
+<DocsPreview>{<AmuxAI size={64} />}</DocsPreview>
+
+```tsx
+import { AmuxAI } from '@lobehub/icons';
+
+export default () => <AmuxAI size={64} />;
+```
+
+## Text
+
+<DocsPreview>{<AmuxAI.Text size={48} />}</DocsPreview>
+
+```tsx
+import { AmuxAI } from '@lobehub/icons';
+
+export default () => <AmuxAI.Text size={48} />;
+```
+
+## Combine
+
+<DocsPreview>
+  {
+    <Flexbox align={'flex-start'} gap={16}>
+      <AmuxAI.Combine size={64} />
+    </Flexbox>
+  }
+</DocsPreview>
+
+```tsx
+import { AmuxAI } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+export default () => (
+  <Flexbox align={'flex-start'} gap={16}>
+    <AmuxAI.Combine size={64} />
+  </Flexbox>
+);
+```
+
+## Avatars
+
+<DocsPreview>
+  {
+    <Flexbox gap={16} horizontal>
+      <AmuxAI.Avatar size={64} />
+      <AmuxAI.Avatar shape={'square'} size={64} />
+    </Flexbox>
+  }
+</DocsPreview>
+
+```tsx
+import { AmuxAI } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+export default () => (
+  <Flexbox gap={16} horizontal>
+    <AmuxAI.Avatar size={64} />
+    <AmuxAI.Avatar shape={'square'} size={64} />
+  </Flexbox>
+);
+```
+
+## Colors
+
+<DocsPreview>
+  {
+    <Flexbox gap={16} horizontal>
+      <ColorPreview color={AmuxAI.colorPrimary} />
+    </Flexbox>
+  }
+</DocsPreview>
+
+```tsx
+import { AmuxAI } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+import ColorPreview from '../components/ColorPreview';
+
+export default () => (
+  <Flexbox gap={16} horizontal>
+    <ColorPreview color={AmuxAI.colorPrimary} />
+  </Flexbox>
+);
+```
