@@ -137,6 +137,7 @@ import Vercel from '../icons/Vercel';
 import VertexAI from '../icons/VertexAI';
 import Vllm from '../icons/Vllm';
 import Volcengine from '../icons/Volcengine';
+import Vora from '../icons/Vora';
 import WaveSpeed from '../icons/WaveSpeed';
 import Wenxin from '../icons/Wenxin';
 import WorkersAI from '../icons/WorkersAI';
@@ -465,4 +466,5 @@ export const rnProviderMappings: RNProviderMapping[] = [
   { Icon: XiaomiMiMo, combineMultiple: 0.7, keywords: [RNModelProvider.XiaomiMiMo] },
   { Icon: WaveSpeed, combineMultiple: 0.7, keywords: [RNModelProvider.WaveSpeed] },
   { Icon: CheaperInference, combineMultiple: 0.8, keywords: [RNModelProvider.CheaperInference] },
+  { Icon: Vora, combineMultiple: 0.85, keywords: [RNModelProvider.Vora] },
 ];

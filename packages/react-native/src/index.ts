@@ -425,6 +425,7 @@ export { default as Vidu, type CompoundedIcon as ViduProps } from './icons/Vidu'
 export { default as Viggle, type CompoundedIcon as ViggleProps } from './icons/Viggle';
 export { default as Vllm, type CompoundedIcon as VllmProps } from './icons/Vllm';
 export { default as Volcengine, type CompoundedIcon as VolcengineProps } from './icons/Volcengine';
+export { default as Vora, type CompoundedIcon as VoraProps } from './icons/Vora';
 export { default as Voyage, type CompoundedIcon as VoyageProps } from './icons/Voyage';
 export { default as Wafer, type CompoundedIcon as WaferProps } from './icons/Wafer';
 export { default as Wandb, type CompoundedIcon as WandbProps } from './icons/Wandb';
