@@ -61,10 +61,6 @@ jobs:
         uses: actions/setup-node@v6
         with:
           node-version: '22'
-
-      - name: Setup npm 7
-        run: npm i -g npm@7 --registry=https://registry.npmjs.org
-
       - name: Install bun
         uses: oven-sh/setup-bun@v2
         with:
@@ -87,7 +83,6 @@ jobs:
         env:
           # Use the Actions token, not secrets.GH_TOKEN (that PAT's account is suspended).
           GITHUB_TOKEN: ${{ github.token }}
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       # Incremental: only icons changed since the last "Auto build static icons" commit are
       # re-exported (removed icons are deleted); shared code / dependency changes, a missing
@@ -121,4 +116,3 @@ jobs:
         run: bun run release:static
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
