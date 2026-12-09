@@ -125,6 +125,7 @@ import Straico from '@/Straico';
 import StreamLake from '@/StreamLake';
 import Sub2API from '@/Sub2API';
 import SubModel from '@/SubModel';
+import SubQ from '@/SubQ';
 import Targon from '@/Targon';
 import Tencent from '@/Tencent';
 import TencentCloud from '@/TencentCloud';
@@ -220,6 +221,7 @@ export const providerMappings: ProviderMapping[] = [
   { Icon: StreamLake, keywords: [ModelProvider.StreamLake] },
   { Icon: Sub2API, keywords: [ModelProvider.Sub2API] },
   { Icon: SubModel, keywords: [ModelProvider.SubModel] },
+  { Icon: SubQ, keywords: [ModelProvider.SubQ] },
   { Icon: Targon, keywords: [ModelProvider.Targon] },
   { Icon: Tencent, keywords: [ModelProvider.Tencent] },
   { Icon: TII, keywords: [ModelProvider.TII] },

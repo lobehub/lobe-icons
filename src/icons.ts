@@ -316,6 +316,7 @@ export { default as Straico, type CompoundedIcon as StraicoProps } from './Strai
 export { default as StreamLake, type CompoundedIcon as StreamLakeProps } from './StreamLake';
 export { default as Sub2API, type CompoundedIcon as Sub2APIProps } from './Sub2API';
 export { default as SubModel, type CompoundedIcon as SubModelProps } from './SubModel';
+export { default as SubQ, type CompoundedIcon as SubQProps } from './SubQ';
 export { default as Suno, type CompoundedIcon as SunoProps } from './Suno';
 export { default as Sync, type CompoundedIcon as SyncProps } from './Sync';
 export { default as Tabbit, type CompoundedIcon as TabbitProps } from './Tabbit';

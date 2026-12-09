@@ -88,6 +88,7 @@ import Sora from '@/Sora';
 import Spark from '@/Spark';
 import Stability from '@/Stability';
 import Stepfun from '@/Stepfun';
+import SubQ from '@/SubQ';
 import Suno from '@/Suno';
 import TII from '@/TII';
 import type { IconType } from '@/types';
@@ -338,5 +339,6 @@ export const modelMappings: ModelMapping[] = [
   { Icon: BAAI, keywords: ['^baai', '^bge-', '/bge-', 'touchd', 'robobrain'] },
   { Icon: Ace, keywords: ['ace-step'] },
   { Icon: Cursor, keywords: ['^composer', '/composer', '-composer'] },
+  { Icon: SubQ, keywords: ['subq-', 'subquadratic'] },
   { Icon: TypeSafeAI, keywords: ['(^|/)jev($|-)', 'typesafe'] },
 ];
