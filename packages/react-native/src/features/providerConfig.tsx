@@ -124,6 +124,7 @@ import Straico from '../icons/Straico';
 import StreamLake from '../icons/StreamLake';
 import Sub2API from '../icons/Sub2API';
 import SubModel from '../icons/SubModel';
+import SubQ from '../icons/SubQ';
 import Targon from '../icons/Targon';
 import Tencent from '../icons/Tencent';
 import TencentCloud from '../icons/TencentCloud';
@@ -216,6 +217,7 @@ export const rnProviderMappings: RNProviderMapping[] = [
   { Icon: StreamLake, keywords: [RNModelProvider.StreamLake] },
   { Icon: Sub2API, keywords: [RNModelProvider.Sub2API] },
   { Icon: SubModel, keywords: [RNModelProvider.SubModel] },
+  { Icon: SubQ, keywords: [RNModelProvider.SubQ] },
   { Icon: Targon, keywords: [RNModelProvider.Targon] },
   { Icon: Tencent, keywords: [RNModelProvider.Tencent] },
   { Icon: TII, keywords: [RNModelProvider.TII] },

@@ -86,6 +86,7 @@ import Sora from '../icons/Sora';
 import Spark from '../icons/Spark';
 import Stability from '../icons/Stability';
 import Stepfun from '../icons/Stepfun';
+import SubQ from '../icons/SubQ';
 import Suno from '../icons/Suno';
 import TII from '../icons/TII';
 import TypeSafeAI from '../icons/TypeSafeAI';
@@ -336,5 +337,6 @@ export const rnModelMappings: RNModelMapping[] = [
   { Icon: BAAI, keywords: ['^baai', '^bge-', '/bge-', 'touchd', 'robobrain'] },
   { Icon: Ace, keywords: ['ace-step'] },
   { Icon: Cursor, keywords: ['^composer', '/composer', '-composer'] },
+  { Icon: SubQ, keywords: ['subq-', 'subquadratic'] },
   { Icon: TypeSafeAI, keywords: ['(^|/)jev($|-)', 'typesafe'] },
 ];

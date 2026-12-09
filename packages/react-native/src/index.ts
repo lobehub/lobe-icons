@@ -387,6 +387,7 @@ export { default as Straico, type CompoundedIcon as StraicoProps } from './icons
 export { default as StreamLake, type CompoundedIcon as StreamLakeProps } from './icons/StreamLake';
 export { default as Sub2API, type CompoundedIcon as Sub2APIProps } from './icons/Sub2API';
 export { default as SubModel, type CompoundedIcon as SubModelProps } from './icons/SubModel';
+export { default as SubQ, type CompoundedIcon as SubQProps } from './icons/SubQ';
 export { default as Suno, type CompoundedIcon as SunoProps } from './icons/Suno';
 export { default as Sync, type CompoundedIcon as SyncProps } from './icons/Sync';
 export { default as Tabbit, type CompoundedIcon as TabbitProps } from './icons/Tabbit';
