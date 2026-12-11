@@ -5843,6 +5843,25 @@
     "title": "SubModel"
   },
   {
+    "color": "#2F499E",
+    "desc": "https://subq.ai",
+    "docsUrl": "sub-q",
+    "fullTitle": "SubQ",
+    "group": "provider",
+    "id": "SubQ",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": true,
+      "hasText": true,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "SubQ"
+  },
+  {
     "color": "#000",
     "desc": "https://app.suno.ai",
     "docsUrl": "suno",

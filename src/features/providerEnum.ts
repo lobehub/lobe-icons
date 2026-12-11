@@ -134,6 +134,7 @@ export enum ModelProvider {
   StreamLake = 'streamlake',
   Sub2API = 'sub2api',
   SubModel = 'submodel',
+  SubQ = 'subq',
   SuperGrok = 'supergrok',
   Taichu = 'taichu',
   Targon = 'targon',
