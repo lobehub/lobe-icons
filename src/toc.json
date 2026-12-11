@@ -4259,6 +4259,25 @@
     "title": "Morph"
   },
   {
+    "color": "#1A1D23",
+    "desc": "https://trymorse.ai",
+    "docsUrl": "morse",
+    "fullTitle": "Morse",
+    "group": "provider",
+    "id": "Morse",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": true,
+      "hasText": true,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Morse"
+  },
+  {
     "color": "#29C16A",
     "desc": "https://moxt.ai",
     "docsUrl": "moxt",
