@@ -151,6 +151,7 @@ export enum ModelProvider {
   VLLM = 'vllm',
   Volcengine = 'volcengine',
   VolcengineCodingPlan = 'volcenginecodingplan',
+  Vora = 'vora',
   WaveSpeed = 'wavespeed',
   Wenxin = 'wenxin',
   WorkersAI = 'workersai',

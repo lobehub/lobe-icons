@@ -6398,6 +6398,25 @@
     "title": "Volcengine"
   },
   {
+    "color": "#2EE59D",
+    "desc": "https://voracompute.com",
+    "docsUrl": "vora",
+    "fullTitle": "Vora Compute",
+    "group": "provider",
+    "id": "Vora",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": true,
+      "hasText": true,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Vora Compute"
+  },
+  {
     "color": "#012E33",
     "desc": "https://voyageai.com",
     "docsUrl": "voyage",

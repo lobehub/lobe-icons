@@ -29,4 +29,16 @@ describe('ProviderIcon brand resolution', () => {
 
     expect(markup).toContain(`<title>${title}</title>`);
   });
+
+  it('uses Vora Compute for provider vora', () => {
+    const monoMarkup = renderToStaticMarkup(<ProviderIcon provider={'vora'} type={'mono'} />);
+    const colorMarkup = renderToStaticMarkup(<ProviderIcon provider={'vora'} type={'color'} />);
+    const combineMarkup = renderToStaticMarkup(
+      <ProviderCombine provider={'vora'} type={'color'} />,
+    );
+
+    expect(monoMarkup).toContain('<title>Vora Compute</title>');
+    expect(colorMarkup).toContain('#2EE59D');
+    expect(combineMarkup).toContain('Vora Compute');
+  });
 });
