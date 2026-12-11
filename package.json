@@ -125,6 +125,7 @@
     ]
   },
   "overrides": {
+    "@semantic-release/npm": "^13.2.0",
     "@semantic-release/release-notes-generator@^11.0.0": "^11.0.1"
   },
   "dependencies": {
