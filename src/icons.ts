@@ -23,6 +23,7 @@ export {
   type CompoundedIcon as AMDRadeonCloudProps,
 } from './AMDRadeonCloud';
 export { default as Amp, type CompoundedIcon as AmpProps } from './Amp';
+export { default as AmuxAI, type CompoundedIcon as AmuxAIProps } from './AmuxAI';
 export { default as Anspire, type CompoundedIcon as AnspireProps } from './Anspire';
 export { default as AntGroup, type CompoundedIcon as AntGroupProps } from './AntGroup';
 export { default as Anthropic, type CompoundedIcon as AnthropicProps } from './Anthropic';
