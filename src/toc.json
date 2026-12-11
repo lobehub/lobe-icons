@@ -2884,6 +2884,26 @@
     "title": "Higress"
   },
   {
+    "color": "#C45100",
+    "colorGradient": "linear-gradient(135deg, #D35800 0%, #C45100 52%, #9C3F00 100%)",
+    "desc": "https://hop-base.com",
+    "docsUrl": "hop-base",
+    "fullTitle": "HopBase",
+    "group": "provider",
+    "id": "HopBase",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": true,
+      "hasText": true,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "HopBase"
+  },
+  {
     "color": "#C7000B",
     "desc": "https://huawei.com",
     "docsUrl": "huawei",
