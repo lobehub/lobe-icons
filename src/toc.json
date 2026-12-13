@@ -57,6 +57,25 @@
     "title": "AdobeFirefly"
   },
   {
+    "color": "#FF7400",
+    "desc": "https://www.adventure-x.cn/",
+    "docsUrl": "adventure-x",
+    "fullTitle": "AdventureX",
+    "group": "application",
+    "id": "AdventureX",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": true,
+      "hasTextCn": false,
+      "hasTextColor": true
+    },
+    "title": "AdventureX"
+  },
+  {
     "color": "#0f6fff",
     "desc": "https://agentvoice.com",
     "docsUrl": "agent-voice",
