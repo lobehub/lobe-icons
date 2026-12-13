@@ -50,10 +50,7 @@ const run = async () => {
         color: styleModule.COLOR_PRIMARY,
         colorGradient: styleModule.COLOR_GRADIENT,
         desc: data?.description,
-        docsUrl:
-          typeof data?.route === 'string'
-            ? data.route.replace(/^\/components\//, '')
-            : customKebabCase(key),
+        docsUrl: customKebabCase(key),
         fullTitle: data?.title,
         group: String(data?.category || data?.group?.title || data?.group).toLowerCase(),
         id: key,
