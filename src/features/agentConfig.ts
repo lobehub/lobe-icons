@@ -1,5 +1,6 @@
 import type { FC } from 'react';
 
+import AdventureX from '@/AdventureX';
 import Amp from '@/Amp';
 import Antigravity from '@/Antigravity';
 import CherryStudio from '@/CherryStudio';
@@ -147,4 +148,5 @@ export const agentMappings: AgentMapping[] = [
   { Icon: Notion, keywords: ['notion'] },
   { Icon: CodeBuddy, keywords: ['code-buddy', 'codebuddy'] },
   { Icon: Devin, keywords: ['devin', 'cognition'] },
+  { Icon: AdventureX, keywords: ['adventurex', 'advx'] },
 ];
