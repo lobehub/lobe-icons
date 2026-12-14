@@ -1,0 +1,99 @@
+---
+title: Rapid-MLX
+description: https://rapidmlx.com
+category: Provider
+---
+
+import { RapidMLX } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+import ColorPreview from '../components/ColorPreview';
+import DocsPreview from '../components/DocsPreview';
+
+## Icons
+
+<DocsPreview>{<RapidMLX size={64} />}</DocsPreview>
+
+```tsx
+import { RapidMLX } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+export default () => <RapidMLX size={64} />;
+```
+
+## Text
+
+<DocsPreview>{<RapidMLX.Text size={48} />}</DocsPreview>
+
+```tsx
+import { RapidMLX } from '@lobehub/icons';
+
+export default () => <RapidMLX.Text size={48} />;
+```
+
+## Combine
+
+<DocsPreview>
+  {
+    <Flexbox gap={16} align={'flex-start'}>
+      <RapidMLX.Combine size={64} />
+    </Flexbox>
+  }
+</DocsPreview>
+
+```tsx
+import { RapidMLX } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+export default () => (
+  <Flexbox gap={16} align={'flex-start'}>
+    <RapidMLX.Combine size={64} />
+  </Flexbox>
+);
+```
+
+## Avatars
+
+<DocsPreview>
+  {
+    <Flexbox gap={16} horizontal>
+      <RapidMLX.Avatar size={64} />
+      <RapidMLX.Avatar size={64} shape={'square'} />
+    </Flexbox>
+  }
+</DocsPreview>
+
+```tsx
+import { RapidMLX } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+export default () => (
+  <Flexbox gap={16} horizontal>
+    <RapidMLX.Avatar size={64} />
+    <RapidMLX.Avatar size={64} shape={'square'} />
+  </Flexbox>
+);
+```
+
+## Colors
+
+<DocsPreview>
+  {
+    <Flexbox gap={16} horizontal>
+      <ColorPreview color={RapidMLX.colorPrimary} />
+    </Flexbox>
+  }
+</DocsPreview>
+
+```tsx
+import { RapidMLX } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+import ColorPreview from '../components/ColorPreview';
+
+export default () => (
+  <Flexbox gap={16} horizontal>
+    <ColorPreview color={RapidMLX.colorPrimary} />
+  </Flexbox>
+);
+```

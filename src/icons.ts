@@ -282,6 +282,7 @@ export { default as Qiniu, type CompoundedIcon as QiniuProps } from './Qiniu';
 export { default as Qoder, type CompoundedIcon as QoderProps } from './Qoder';
 export { default as Qwen, type CompoundedIcon as QwenProps } from './Qwen';
 export { default as Railway, type CompoundedIcon as RailwayProps } from './Railway';
+export { default as RapidMLX, type CompoundedIcon as RapidMLXProps } from './RapidMLX';
 export { default as Recraft, type CompoundedIcon as RecraftProps } from './Recraft';
 export { default as Reflection, type CompoundedIcon as ReflectionProps } from './Reflection';
 export { default as Reka, type CompoundedIcon as RekaProps } from './Reka';
