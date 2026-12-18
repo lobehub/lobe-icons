@@ -209,6 +209,7 @@ export { default as LmStudio, type CompoundedIcon as LmStudioProps } from './LmS
 export { default as LobeBase, type CompoundedIcon as LobeBaseProps } from './LobeBase';
 export { default as LobeHub, type CompoundedIcon as LobeHubProps } from './LobeHub';
 export { default as Lobot, type CompoundedIcon as LobotProps } from './Lobot';
+export { default as Logits, type CompoundedIcon as LogitsProps } from './Logits';
 export { default as LongCat, type CompoundedIcon as LongCatProps } from './LongCat';
 export { default as Lovable, type CompoundedIcon as LovableProps } from './Lovable';
 export { default as Lovart, type CompoundedIcon as LovartProps } from './Lovart';
