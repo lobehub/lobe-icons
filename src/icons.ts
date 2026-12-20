@@ -205,6 +205,7 @@ export { default as LlamaIndex, type CompoundedIcon as LlamaIndexProps } from '.
 export { default as LLaVA, type CompoundedIcon as LLaVAProps } from './LLaVA';
 export { default as LlmApi, type CompoundedIcon as LlmApiProps } from './LlmApi';
 export { default as LlmGateway, type CompoundedIcon as LlmGatewayProps } from './LlmGateway';
+export { default as LlmRosetta, type CompoundedIcon as LlmRosettaProps } from './LlmRosetta';
 export { default as LmStudio, type CompoundedIcon as LmStudioProps } from './LmStudio';
 export { default as LobeBase, type CompoundedIcon as LobeBaseProps } from './LobeBase';
 export { default as LobeHub, type CompoundedIcon as LobeHubProps } from './LobeHub';

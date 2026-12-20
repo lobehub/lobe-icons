@@ -1,0 +1,44 @@
+---
+title: LLM-Rosetta
+description: https://github.com/Oaklight/llm-rosetta
+category: Provider
+---
+
+import { LlmRosetta } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+import ColorPreview from '../components/ColorPreview';
+import DocsPreview from '../components/DocsPreview';
+
+## Icons
+
+<DocsPreview>{<LlmRosetta size={64} />}</DocsPreview>
+
+```tsx
+import { LlmRosetta } from '@lobehub/icons';
+
+export default () => <LlmRosetta size={64} />;
+```
+
+## Colors
+
+<DocsPreview>
+  {
+    <Flexbox gap={16} horizontal>
+      <ColorPreview color={LlmRosetta.colorPrimary} />
+    </Flexbox>
+  }
+</DocsPreview>
+
+```tsx
+import { LlmRosetta } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+import ColorPreview from '../components/ColorPreview';
+
+export default () => (
+  <Flexbox gap={16} horizontal>
+    <ColorPreview color={LlmRosetta.colorPrimary} />
+  </Flexbox>
+);
+```
