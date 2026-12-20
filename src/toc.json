@@ -5748,6 +5748,25 @@
   },
   {
     "color": "#000",
+    "desc": "https://stencil.so",
+    "docsUrl": "stencil",
+    "fullTitle": "Stencil",
+    "group": "provider",
+    "id": "Stencil",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": false,
+      "hasCombine": true,
+      "hasText": true,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Stencil"
+  },
+  {
+    "color": "#000",
     "desc": "https://stepfun.com",
     "docsUrl": "stepfun",
     "fullTitle": "Stepfun (阶跃星辰)",
