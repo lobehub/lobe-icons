@@ -3723,6 +3723,25 @@
     "title": "LLM Gateway"
   },
   {
+    "color": "#1e293b",
+    "desc": "https://github.com/Oaklight/llm-rosetta",
+    "docsUrl": "llm-rosetta",
+    "fullTitle": "LLM-Rosetta",
+    "group": "provider",
+    "id": "LlmRosetta",
+    "param": {
+      "hasAvatar": false,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": false,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "LLM-Rosetta"
+  },
+  {
     "color": "#4338CA",
     "colorGradient": "linear-gradient(135deg, #6C78EF, #4F14BE)",
     "desc": "https://lmstudio.ai",
