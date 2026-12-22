@@ -6149,6 +6149,25 @@
     "title": "Udio"
   },
   {
+    "color": "#080808",
+    "desc": "https://uncensoredlabs.dev",
+    "docsUrl": "uncensored-labs",
+    "fullTitle": "UncensoredLabs",
+    "group": "provider",
+    "id": "UncensoredLabs",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": false,
+      "hasCombine": true,
+      "hasText": true,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "UncensoredLabs"
+  },
+  {
     "color": "#1A1A1A",
     "desc": "https://union-alpha.com",
     "docsUrl": "union-alpha",

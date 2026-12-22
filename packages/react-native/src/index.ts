@@ -406,6 +406,10 @@ export { default as Tripo, type CompoundedIcon as TripoProps } from './icons/Tri
 export { default as TuriX, type CompoundedIcon as TuriXProps } from './icons/TuriX';
 export { default as TypeSafeAI, type CompoundedIcon as TypeSafeAIProps } from './icons/TypeSafeAI';
 export { default as Udio, type CompoundedIcon as UdioProps } from './icons/Udio';
+export {
+  default as UncensoredLabs,
+  type CompoundedIcon as UncensoredLabsProps,
+} from './icons/UncensoredLabs';
 export { default as UnionAlpha, type CompoundedIcon as UnionAlphaProps } from './icons/UnionAlpha';
 export { default as Unsloth, type CompoundedIcon as UnslothProps } from './icons/Unsloth';
 export {

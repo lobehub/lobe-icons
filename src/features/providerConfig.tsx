@@ -132,6 +132,7 @@ import TII from '@/TII';
 import Together from '@/Together';
 import type { IconType } from '@/types';
 import TypeSafeAI from '@/TypeSafeAI';
+import UncensoredLabs from '@/UncensoredLabs';
 import Unsloth from '@/Unsloth';
 import Upstage from '@/Upstage';
 import V0 from '@/V0';
@@ -224,6 +225,7 @@ export const providerMappings: ProviderMapping[] = [
   { Icon: Tencent, keywords: [ModelProvider.Tencent] },
   { Icon: TII, keywords: [ModelProvider.TII] },
   { Icon: TypeSafeAI, keywords: [ModelProvider.TypeSafe, 'typesafe-ai', 'typesafeai'] },
+  { Icon: UncensoredLabs, keywords: [ModelProvider.UncensoredLabs] },
   { Icon: Unsloth, keywords: [ModelProvider.Unsloth] },
   { Icon: Yandex, keywords: [ModelProvider.Yandex] },
 

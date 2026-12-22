@@ -130,6 +130,7 @@ import TencentCloud from '../icons/TencentCloud';
 import TII from '../icons/TII';
 import Together from '../icons/Together';
 import TypeSafeAI from '../icons/TypeSafeAI';
+import UncensoredLabs from '../icons/UncensoredLabs';
 import Unsloth from '../icons/Unsloth';
 import Upstage from '../icons/Upstage';
 import V0 from '../icons/V0';
@@ -220,6 +221,7 @@ export const rnProviderMappings: RNProviderMapping[] = [
   { Icon: Tencent, keywords: [RNModelProvider.Tencent] },
   { Icon: TII, keywords: [RNModelProvider.TII] },
   { Icon: TypeSafeAI, keywords: [RNModelProvider.TypeSafe, 'typesafe-ai', 'typesafeai'] },
+  { Icon: UncensoredLabs, keywords: [RNModelProvider.UncensoredLabs] },
   { Icon: Unsloth, keywords: [RNModelProvider.Unsloth] },
   { Icon: Yandex, keywords: [RNModelProvider.Yandex] },
 
