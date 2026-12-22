@@ -1,0 +1,98 @@
+---
+title: UncensoredLabs
+description: https://uncensoredlabs.dev
+category: Provider
+---
+
+import { UncensoredLabs } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+import ColorPreview from '../components/ColorPreview';
+import DocsPreview from '../components/DocsPreview';
+
+## Icons
+
+<DocsPreview>{<UncensoredLabs size={64} />}</DocsPreview>
+
+```tsx
+import { UncensoredLabs } from '@lobehub/icons';
+
+export default () => <UncensoredLabs size={64} />;
+```
+
+## Text
+
+<DocsPreview>{<UncensoredLabs.Text size={48} />}</DocsPreview>
+
+```tsx
+import { UncensoredLabs } from '@lobehub/icons';
+
+export default () => <UncensoredLabs.Text size={48} />;
+```
+
+## Combine
+
+<DocsPreview>
+  {
+    <Flexbox gap={16} align={'flex-start'}>
+      <UncensoredLabs.Combine size={64} />
+    </Flexbox>
+  }
+</DocsPreview>
+
+```tsx
+import { UncensoredLabs } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+export default () => (
+  <Flexbox gap={16} align={'flex-start'}>
+    <UncensoredLabs.Combine size={64} />
+  </Flexbox>
+);
+```
+
+## Avatars
+
+<DocsPreview>
+  {
+    <Flexbox gap={16} horizontal>
+      <UncensoredLabs.Avatar size={64} />
+      <UncensoredLabs.Avatar size={64} shape={'square'} />
+    </Flexbox>
+  }
+</DocsPreview>
+
+```tsx
+import { UncensoredLabs } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+export default () => (
+  <Flexbox gap={16} horizontal>
+    <UncensoredLabs.Avatar size={64} />
+    <UncensoredLabs.Avatar size={64} shape={'square'} />
+  </Flexbox>
+);
+```
+
+## Colors
+
+<DocsPreview>
+  {
+    <Flexbox gap={16} horizontal>
+      <ColorPreview color={UncensoredLabs.colorPrimary} />
+    </Flexbox>
+  }
+</DocsPreview>
+
+```tsx
+import { UncensoredLabs } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+import ColorPreview from '../components/ColorPreview';
+
+export default () => (
+  <Flexbox gap={16} horizontal>
+    <ColorPreview color={UncensoredLabs.colorPrimary} />
+  </Flexbox>
+);
+```

@@ -20,6 +20,18 @@ describe('ProviderIcon brand resolution', () => {
     expect(markup).toContain('TypeSafe AI');
   });
 
+  it('uses UncensoredLabs in ProviderIcon and ProviderCombine for uncensoredlabs', () => {
+    const iconMarkup = renderToStaticMarkup(
+      <ProviderIcon provider={'uncensoredlabs'} type={'mono'} />,
+    );
+    const combineMarkup = renderToStaticMarkup(
+      <ProviderCombine provider={'uncensoredlabs'} type={'mono'} />,
+    );
+
+    expect(iconMarkup).toContain('<title>UncensoredLabs</title>');
+    expect(combineMarkup).toContain('UncensoredLabs');
+  });
+
   it.each([
     ['elevenlabs', 'ElevenLabs'],
     ['fishaudio', 'FishAudio'],

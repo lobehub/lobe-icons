@@ -142,6 +142,7 @@ export enum RNModelProvider {
   TII = 'tii',
   TogetherAI = 'togetherai',
   TypeSafe = 'typesafe',
+  UncensoredLabs = 'uncensoredlabs',
   Unsloth = 'unsloth',
   Upstage = 'upstage',
   V0 = 'v0',
