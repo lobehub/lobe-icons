@@ -5517,6 +5517,25 @@
     "title": "SenseNova"
   },
   {
+    "color": "#111111",
+    "desc": "https://sidehop.com",
+    "docsUrl": "sidehop",
+    "fullTitle": "Sidehop",
+    "group": "provider",
+    "id": "Sidehop",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": true,
+      "hasText": true,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Sidehop"
+  },
+  {
     "color": "#6E29F6",
     "desc": "https://siliconflow.com",
     "docsUrl": "silicon-cloud",

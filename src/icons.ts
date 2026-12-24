@@ -299,6 +299,7 @@ export { default as Search1API, type CompoundedIcon as Search1APIProps } from '.
 export { default as SearchApi, type CompoundedIcon as SearchApiProps } from './SearchApi';
 export { default as SearXNG, type CompoundedIcon as SearXNGProps } from './SearXNG';
 export { default as SenseNova, type CompoundedIcon as SenseNovaProps } from './SenseNova';
+export { default as Sidehop, type CompoundedIcon as SidehopProps } from './Sidehop';
 export { default as SiliconCloud, type CompoundedIcon as SiliconCloudProps } from './SiliconCloud';
 export { default as SillyTavern, type CompoundedIcon as SillyTavernProps } from './SillyTavern';
 export { default as Skywork, type CompoundedIcon as SkyworkProps } from './Skywork';
