@@ -36,6 +36,7 @@ import CheaperInference from '@/CheaperInference';
 import Civitai from '@/Civitai';
 import Claude from '@/Claude';
 import Cloudflare from '@/Cloudflare';
+import Codex from '@/Codex';
 import Cohere from '@/Cohere';
 import CometAPI from '@/CometAPI';
 import ComfyUI from '@/ComfyUI';
@@ -287,7 +288,22 @@ export const providerMappings: ProviderMapping[] = [
     keywords: [ModelProvider.Moonshot, ModelProvider.KimiCodingPlan],
   },
   { Icon: Novita, keywords: [ModelProvider.Novita] },
-  { Icon: OpenAI, keywords: [ModelProvider.ChatGPT, ModelProvider.OpenAI] },
+  {
+    // Codex artwork tells the subscription apart from the OpenAI API; the name stays ChatGPT.
+    Combine: memo(({ size = 24, type = 'color', ...props }) => (
+      <Codex.Combine
+        extra={'ChatGPT'}
+        extraStyle={{ fontWeight: '600' }}
+        showText={false}
+        size={size}
+        type={type}
+        {...props}
+      />
+    )),
+    Icon: Codex,
+    keywords: [ModelProvider.ChatGPT],
+  },
+  { Icon: OpenAI, keywords: [ModelProvider.OpenAI] },
   {
     Icon: OpenCode,
     keywords: [

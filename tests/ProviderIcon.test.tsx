@@ -29,4 +29,20 @@ describe('ProviderIcon brand resolution', () => {
 
     expect(markup).toContain(`<title>${title}</title>`);
   });
+
+  it('uses the Codex artwork for chatgpt and keeps OpenAI for openai', () => {
+    const chatgpt = renderToStaticMarkup(<ProviderIcon provider={'chatgpt'} type={'avatar'} />);
+    const openai = renderToStaticMarkup(<ProviderIcon provider={'openai'} type={'avatar'} />);
+
+    expect(chatgpt).toContain('<title>Codex</title>');
+    expect(openai).toContain('<title>OpenAI</title>');
+  });
+
+  it('names the chatgpt wordmark ChatGPT, not Codex', () => {
+    const markup = renderToStaticMarkup(<ProviderCombine provider={'chatgpt'} />);
+
+    expect(markup).toContain('ChatGPT</span>');
+    // Only the logo: the Codex text mark is not rendered.
+    expect(markup.match(/<svg /g)).toHaveLength(1);
+  });
 });
