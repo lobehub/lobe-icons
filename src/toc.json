@@ -1815,6 +1815,25 @@
     "title": "Deep Cogito"
   },
   {
+    "color": "#E042FF",
+    "desc": "https://deepgram.com",
+    "docsUrl": "deepgram",
+    "fullTitle": "Deepgram",
+    "group": "model",
+    "id": "Deepgram",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": false,
+      "hasCombine": false,
+      "hasText": true,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Deepgram"
+  },
+  {
     "color": "#fff",
     "desc": "https://deepinfra.com",
     "docsUrl": "deep-infra",

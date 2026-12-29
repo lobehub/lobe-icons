@@ -1,0 +1,78 @@
+---
+title: Deepgram
+description: https://deepgram.com
+category: Model
+---
+
+import { Deepgram } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+import ColorPreview from '../components/ColorPreview';
+import DocsPreview from '../components/DocsPreview';
+
+## Icons
+
+<DocsPreview>{<Deepgram size={64} />}</DocsPreview>
+
+```tsx
+import { Deepgram } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+export default () => <Deepgram size={64} />;
+```
+
+## Text
+
+<DocsPreview>{<Deepgram.Text size={48} />}</DocsPreview>
+
+```tsx
+import { Deepgram } from '@lobehub/icons';
+
+export default () => <Deepgram.Text size={48} />;
+```
+
+## Avatars
+
+<DocsPreview>
+  {
+    <Flexbox gap={16} horizontal>
+      <Deepgram.Avatar size={64} />
+      <Deepgram.Avatar size={64} shape={'square'} />
+    </Flexbox>
+  }
+</DocsPreview>
+
+```tsx
+import { Deepgram } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+export default () => (
+  <Flexbox gap={16} horizontal>
+    <Deepgram.Avatar size={64} />
+    <Deepgram.Avatar size={64} shape={'square'} />
+  </Flexbox>
+);
+```
+
+## Colors
+
+<DocsPreview>
+  {
+    <Flexbox gap={16} horizontal>
+      <ColorPreview color={Deepgram.colorPrimary} />
+    </Flexbox>
+  }
+</DocsPreview>
+
+```tsx
+import { Deepgram } from '@lobehub/icons';
+import { Flexbox } from '@lobehub/ui';
+
+import ColorPreview from '../components/ColorPreview';
+
+export default () => (
+  <Flexbox gap={16} horizontal>
+    <ColorPreview color={Deepgram.colorPrimary} />
+  </Flexbox>
+);
+```
