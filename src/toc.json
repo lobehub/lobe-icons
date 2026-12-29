@@ -3933,6 +3933,25 @@
     "title": "Make"
   },
   {
+    "color": "#2430F0",
+    "desc": "https://manifest.build",
+    "docsUrl": "manifest",
+    "fullTitle": "Manifest",
+    "group": "provider",
+    "id": "Manifest",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": true,
+      "hasText": true,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Manifest"
+  },
+  {
     "color": "#fff",
     "desc": "https://manus.im",
     "docsUrl": "manus",
