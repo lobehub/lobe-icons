@@ -264,6 +264,7 @@ export { default as PaLM, type CompoundedIcon as PaLMProps } from './PaLM';
 export { default as Parasail, type CompoundedIcon as ParasailProps } from './Parasail';
 export { default as Perceptron, type CompoundedIcon as PerceptronProps } from './Perceptron';
 export { default as Perplexity, type CompoundedIcon as PerplexityProps } from './Perplexity';
+export { default as Pethost, type CompoundedIcon as PethostProps } from './Pethost';
 export { default as Phala, type CompoundedIcon as PhalaProps } from './Phala';
 export { default as Phidata, type CompoundedIcon as PhidataProps } from './Phidata';
 export { default as Phind, type CompoundedIcon as PhindProps } from './Phind';
