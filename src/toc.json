@@ -4319,7 +4319,7 @@
   {
     "color": "#EA4B71",
     "desc": "https://n8n.io",
-    "docsUrl": "n-8-n",
+    "docsUrl": "n8n",
     "fullTitle": "n8n",
     "group": "application",
     "id": "N8n",
@@ -6228,7 +6228,7 @@
   {
     "color": "#000",
     "desc": "https://v0.dev",
-    "docsUrl": "v-0",
+    "docsUrl": "v0",
     "fullTitle": "V0 (Vercel)",
     "group": "application",
     "id": "V0",
