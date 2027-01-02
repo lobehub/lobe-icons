@@ -5193,6 +5193,25 @@
     "title": "Railway"
   },
   {
+    "color": "#0A0A0A",
+    "desc": "https://rapidmlx.com",
+    "docsUrl": "rapid-mlx",
+    "fullTitle": "Rapid-MLX",
+    "group": "provider",
+    "id": "RapidMLX",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": false,
+      "hasCombine": true,
+      "hasText": true,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Rapid-MLX"
+  },
+  {
     "color": "#000",
     "desc": "https://recraft.ai",
     "docsUrl": "recraft",
