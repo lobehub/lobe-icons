@@ -102,6 +102,7 @@ export { default as Dbrx, type CompoundedIcon as DbrxProps } from './Dbrx';
 export { default as Decart, type CompoundedIcon as DecartProps } from './Decart';
 export { default as DeepAI, type CompoundedIcon as DeepAIProps } from './DeepAI';
 export { default as DeepCogito, type CompoundedIcon as DeepCogitoProps } from './DeepCogito';
+export { default as Deepgram, type CompoundedIcon as DeepgramProps } from './Deepgram';
 export { default as DeepInfra, type CompoundedIcon as DeepInfraProps } from './DeepInfra';
 export { default as DeepL, type CompoundedIcon as DeepLProps } from './DeepL';
 export { default as DeepMind, type CompoundedIcon as DeepMindProps } from './DeepMind';
