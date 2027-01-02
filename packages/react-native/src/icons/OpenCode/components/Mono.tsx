@@ -14,6 +14,7 @@ const Icon = memo<RNIconProps>(({ size = 24, style, color = '#000000', ...rest }
       width={size}
       {...rest}
     >
+      <Path d="M16 18H8v-8h8v8z" fill={color} fillOpacity=".2" />
       <Path d="M16 6H8v12h8V6zm4 16H4V2h16v20z" fill={color} />
     </Svg>
   );

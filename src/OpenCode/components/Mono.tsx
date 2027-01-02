@@ -19,6 +19,7 @@ const Icon: IconType = memo(({ size = '1em', style, ...rest }) => {
       {...rest}
     >
       <title>{TITLE}</title>
+      <path d="M16 18H8v-8h8v8z" fillOpacity=".2" />
       <path d="M16 6H8v12h8V6zm4 16H4V2h16v20z" />
     </svg>
   );
