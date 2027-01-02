@@ -4850,6 +4850,25 @@
     "title": "Perplexity"
   },
   {
+    "color": "#0e0e0e",
+    "desc": "https://pethost.dev",
+    "docsUrl": "pethost",
+    "fullTitle": "Pethost",
+    "group": "application",
+    "id": "Pethost",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": false,
+      "hasCombine": true,
+      "hasText": true,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Pethost"
+  },
+  {
     "color": "#CDFA50",
     "desc": "https://phala.com",
     "docsUrl": "phala",
