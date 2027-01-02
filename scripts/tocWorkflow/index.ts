@@ -1,9 +1,10 @@
-import matter from 'gray-matter';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-import { customKebabCase } from './utils';
+import matter from 'gray-matter';
+
+import { docsKebabCase } from './utils';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -50,7 +51,7 @@ const run = async () => {
         color: styleModule.COLOR_PRIMARY,
         colorGradient: styleModule.COLOR_GRADIENT,
         desc: data?.description,
-        docsUrl: customKebabCase(key),
+        docsUrl: docsKebabCase(key),
         fullTitle: data?.title,
         group: String(data?.category || data?.group?.title || data?.group).toLowerCase(),
         id: key,

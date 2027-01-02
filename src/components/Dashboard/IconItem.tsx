@@ -16,7 +16,7 @@ import type { ReactNode } from 'react';
 import { memo, useCallback, useRef } from 'react';
 import { Link } from 'react-router';
 
-import { customKebabCase, docsKebabCase } from '@/components/Dashboard/utils';
+import { docsKebabCase, getMainSiteIconUrl } from '@/components/Dashboard/utils';
 
 const styles = createStaticStyles(({ css, cssVar }) => {
   const colorText = cx(
@@ -137,7 +137,7 @@ const IconItem = memo<IconItemProps>(({ children, title, color, id }) => {
         <Flexbox horizontal flex={1} paddingInline={12}>
           <Center flex={1} height={32}>
             <a
-              href={`https://lobehub.com/icons/${customKebabCase(id)}`}
+              href={getMainSiteIconUrl(id)}
               rel="noreferrer"
               style={{ color: 'inherit' }}
               target={'_blank'}
