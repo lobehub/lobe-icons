@@ -65,6 +65,7 @@ export enum ModelProvider {
   GreenPT = 'greenpt',
   Groq = 'groq',
   Higress = 'higress',
+  HIPS = 'hips',
   Huawei = 'huawei',
   HuaweiCloud = 'huaweicloud',
   HuggingFace = 'huggingface',

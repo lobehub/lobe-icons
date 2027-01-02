@@ -65,6 +65,7 @@ export enum RNModelProvider {
   GreenPT = 'greenpt',
   Groq = 'groq',
   Higress = 'higress',
+  HIPS = 'hips',
   Huawei = 'huawei',
   HuaweiCloud = 'huaweicloud',
   HuggingFace = 'huggingface',
