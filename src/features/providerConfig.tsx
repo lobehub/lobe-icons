@@ -64,6 +64,7 @@ import GreenPT from '@/GreenPT';
 import Grok from '@/Grok';
 import Groq from '@/Groq';
 import Higress from '@/Higress';
+import HIPS from '@/HIPS';
 import Huawei from '@/Huawei';
 import HuaweiCloud from '@/HuaweiCloud';
 import HuggingFace from '@/HuggingFace';
@@ -461,4 +462,5 @@ export const providerMappings: ProviderMapping[] = [
   { Icon: XiaomiMiMo, combineMultiple: 0.7, keywords: [ModelProvider.XiaomiMiMo] },
   { Icon: WaveSpeed, combineMultiple: 0.7, keywords: [ModelProvider.WaveSpeed] },
   { Icon: CheaperInference, combineMultiple: 0.8, keywords: [ModelProvider.CheaperInference] },
+  { Icon: HIPS, combineMultiple: 1, keywords: [ModelProvider.HIPS] },
 ];

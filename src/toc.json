@@ -2884,6 +2884,25 @@
     "title": "Higress"
   },
   {
+    "color": "#007DBB",
+    "desc": "https://hips.com",
+    "docsUrl": "hips",
+    "fullTitle": "HIPS",
+    "group": "provider",
+    "id": "HIPS",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": true,
+      "hasText": true,
+      "hasTextCn": false,
+      "hasTextColor": true
+    },
+    "title": "HIPS"
+  },
+  {
     "color": "#C7000B",
     "desc": "https://huawei.com",
     "docsUrl": "huawei",

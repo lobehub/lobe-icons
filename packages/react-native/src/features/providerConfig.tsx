@@ -63,6 +63,7 @@ import GreenPT from '../icons/GreenPT';
 import Grok from '../icons/Grok';
 import Groq from '../icons/Groq';
 import Higress from '../icons/Higress';
+import HIPS from '../icons/HIPS';
 import Huawei from '../icons/Huawei';
 import HuaweiCloud from '../icons/HuaweiCloud';
 import HuggingFace from '../icons/HuggingFace';
@@ -465,4 +466,5 @@ export const rnProviderMappings: RNProviderMapping[] = [
   { Icon: XiaomiMiMo, combineMultiple: 0.7, keywords: [RNModelProvider.XiaomiMiMo] },
   { Icon: WaveSpeed, combineMultiple: 0.7, keywords: [RNModelProvider.WaveSpeed] },
   { Icon: CheaperInference, combineMultiple: 0.8, keywords: [RNModelProvider.CheaperInference] },
+  { Icon: HIPS, combineMultiple: 1, keywords: [RNModelProvider.HIPS] },
 ];
