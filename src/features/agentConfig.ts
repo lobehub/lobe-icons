@@ -134,7 +134,7 @@ export const agentMappings: AgentMapping[] = [
   { Icon: Zencoder, keywords: ['zencoder'] },
   { Icon: Coze, keywords: ['coze-coding', 'coze'] },
   { Icon: Dify, keywords: ['dify'] },
-  { Icon: Antigravity, keywords: ['antigravity', 'google'] },
+  { Icon: Antigravity, keywords: ['antigravity', 'google', '(^|[^a-z0-9])agy($|[^a-z0-9])'] },
   { Icon: Qoder, keywords: ['qoder-work', 'qoder'] },
   { Icon: Qwen, keywords: ['qwen-code', 'qwen'] },
   { Icon: Microsoft, keywords: ['windows', 'vscode', 'micode'] },
